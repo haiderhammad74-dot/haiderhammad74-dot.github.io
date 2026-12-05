@@ -46,5 +46,12 @@
     </a>
   </div>
   <iframe src="Hammad_Haider_Resume.pdf?v=2" title="Resume PDF"></iframe>
+  
+<script>
+  const pdfUrl = "Hammad_Haider_Resume.pdf?v=" + Date.now();
+  document.querySelector("iframe").src = pdfUrl;
+  document.querySelector(".download").href = pdfUrl;
+</script>
+
 </body>
 </html>
